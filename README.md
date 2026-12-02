@@ -1,5 +1,7 @@
 # Тестовое задание для QA Engineer
 
+> **Результаты выполнения:** чек-лист, баг-репорты, вопросы, инструкция запуска и итог прогона — в [REPORT.md](docs/REPORT.md). Автотесты — `tests/test_booking.py`, page object — `pages/booking_page.py`.
+
 Тестируемая страница: <https://rcsi-science.github.io/demo-roomly/>
 
 Каркас для автоматизации находится в корне репозитория.
